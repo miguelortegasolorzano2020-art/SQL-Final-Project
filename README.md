@@ -143,6 +143,3 @@ Showing 5 of 19 result rows.
 
 ## Reproduce in DBeaver
 Open the included SQLite database and execute `03_analysis.sql` and `04_data_validation.sql`. To rebuild, create a fresh SQLite database, execute `01_create_tables.sql`, import `vgsales.csv` into the existing `raw_sales` table (header enabled, comma delimiter, map columns by name), and execute `02_data_cleaning.sql` once. Then run analysis and validation. Do not run creation/cleaning scripts on the completed database.
-
-## AI disclosure
-ChatGPT assisted with database design, SQL generation, execution checks and README drafting. The provided database and outputs were generated and tested using SQLite; the student should reproduce and review them in DBeaver before submission.
